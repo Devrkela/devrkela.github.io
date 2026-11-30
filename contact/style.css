@@ -1,0 +1,308 @@
+html{
+    font-size:24px;
+    background:oklch(0.98 0 0);
+}
+
+hr{
+    padding:0;
+    border:none;
+    border-bottom:1px solid oklch(0.9 0 0);
+}
+
+header{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+header > #logo{
+    width:128px;
+
+    display:flex;
+    justify-content:center;
+
+    font-size:28px;
+    font-weight:800;
+    line-height:2rem;
+}
+
+*{
+    margin:0;
+    padding:0;
+
+    font-size:14px;
+    line-height:1rem;
+    font-family:sans-serif;
+
+    box-sizing:border-box;
+}
+
+
+body{
+    width:100%;
+    height:100%;
+}
+
+
+header{
+    position:relative;
+    height:3rem;
+    width:100%;
+
+    background:white;
+    display:flex;
+    flex-direction:row;
+    justify-content:center;
+    align-items:center;
+    
+}
+
+header > .menu{
+    position:absolute;
+    left:1rem;
+
+    border:1px solid black;
+    width:2rem;
+    height:2rem;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+header > .menu > img{
+    width:1rem;
+    height:1rem;
+}
+
+aside{
+    position:absolute;
+
+    top:4rem;
+    left:1rem;
+    bottom:1rem;
+
+    overflow-y:overlay;
+    
+    background:white
+}
+
+h1{
+    font-size:20px;
+    font-weight:600;
+    line-height:1rem;
+    font-family:sans-serif;
+}
+
+h2{
+    font-size:18px;
+    font-weight:600;
+    line-height:1rem;
+    font-family:sans-serif;
+}
+
+p{
+    font-size:14px;
+    line-height:1rem;
+}
+
+#horaire{
+    padding:1rem;
+    background:white;
+
+    border-radius:1rem;
+    
+}
+
+.emphasis{
+    font-weight:bold;
+}
+
+.primary{
+    color:#ff2e2e;
+}
+
+#horaire > ul{
+    margin-top:0.5rem;
+    margin-left:1rem;
+}
+
+#contact{
+    width:360px;
+    box-sizing:border-box;
+}
+
+#contact-ctas{
+    display:flex;
+    flex-direction:column;
+    gap:1rem;
+}
+
+.contact-cta{
+    list-style:none;
+
+    display:grid;
+
+    grid-template-columns:max-content 1fr;
+    grid-template-rows:1fr;
+    gap:0.5rem;
+
+    padding:1rem;
+
+    background:white;
+
+    border-radius:1rem;
+}
+
+.icon{
+    width:2rem;
+    height:2rem;
+    border:1px solid oklch(0.95 0 0);
+    border-radius:8px;
+
+    display:flex;
+
+    justify-content:center;
+    align-items:center;
+}
+
+.contact-cta > .description > p{
+    margin-bottom:1rem;
+}
+
+.contact-cta > .description > a{
+    letter-spacing:0.5px;
+}
+
+main{
+    position:absolute;
+
+    top:4rem;
+    left:408px;
+    right:1rem;
+    bottom:1rem;
+
+    padding:1rem;
+    background:white;
+
+    display:flex;
+    justify-content:top;
+    align-items:center;
+
+    flex-direction:column;
+
+    overflow:overlay;
+}
+
+main > h1{
+    width:360px;
+    height:max-content;
+    text-align:center;
+}
+
+main > hr{
+    width:360px;
+    margin-top:1rem;
+    margin-bottom:1rem;
+}
+
+.selectors{
+    display:flex;
+    flex-wrap:wrap;
+    gap:1rem;
+    justify-content:center;
+
+    padding-bottom:3rem;
+}
+
+.selector{
+    position:relative;
+    list-style:none;
+    width:240px;
+    border:1px solid oklch(0.95 0 0);
+    border-radius:0.5rem;
+    padding:1rem;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    text-align:center;
+}
+
+.selector.select{
+    border-color:#1d3bb5;
+}
+
+.selector > .icon{
+    border-radius:50%;
+    margin-bottom:1rem;
+}
+
+.continue{
+    position:fixed;
+    bottom:2rem;
+
+    font-family: serif;
+
+    font-size:24px;
+
+    background:#1d3bb5DD;
+    backdrop-filter:blur(4px);
+    border-radius:1rem;
+    border:none;
+    color:white;
+    padding:0.5rem 1rem;
+    
+}
+
+.selector > .hint{
+    width:1rem;
+    height:1rem;
+
+    position:absolute;
+    top:0.5rem;;
+    right:0.5rem;
+    
+    border-radius:50%;
+    
+    background:white;
+    border:1px solid oklch(0.90 0 0);
+}
+
+.selector.select > .hint{
+    border:none;
+    background:#1d3bb5DD;
+}
+
+
+@media (width <856px){
+    body{
+        display:flex;
+        flex-direction:column;
+        align-items:center;
+    }
+    main, aside{
+        position:relative;
+
+        top:unset;
+        left:unset;
+        bottom:unset;
+        right:unset;
+        margin-top:1rem;
+    }
+
+    #contact-ctas{
+        display:flex;
+        flex-direction:row;
+        flex-wrap:wrap;
+        justify-content:center;        
+    }
+
+        .contact-cta{
+            flex-grow:1;
+        }
+
+    #contact{
+        width:100%;
+    }
+}

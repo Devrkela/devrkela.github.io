@@ -1,0 +1,170 @@
+html{
+    font-size:24px;
+    background:oklch(0.98 0 0);
+}
+
+.logo{
+    height:1rem;
+}
+
+body{
+    margin:0;
+}
+
+h1{
+    margin:0;
+    font-size:2rem;
+    line-height:2rem;
+}
+
+h2{
+    font-size:1rem;
+    line-height:2rem;
+    margin:0;
+}
+
+p{
+    margin:0;
+
+    font-size:16px;
+    line-height:1rem;
+}
+
+header{
+    position:relative;
+    height:3rem;
+    width:100%;
+
+    background:white;
+    display:flex;
+    flex-direction:row;
+    justify-content:center;
+    align-items:center;
+    
+}
+
+header > .menu{
+    position:absolute;
+    left:1rem;
+
+    border:1px solid black;
+    width:2rem;
+    height:2rem;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+header > .menu > img{
+    width:1rem;
+    height:1rem;
+}
+
+main{
+    position:absolute;
+    top:4rem;
+    left:1rem;
+    right:408px;
+    bottom:1rem;
+    
+    background:white;
+    padding:2rem;
+}
+
+article.description > h1{
+    max-width:512px;
+    margin-bottom:1rem;
+}
+
+article.description > p{
+    max-width:512px;
+}
+
+aside{
+    position:absolute;
+
+    top:4rem;
+    right:1rem;
+    width:360px;
+    bottom:1rem;
+
+    background:white;
+
+    overflow:hidden;
+
+    border-radius:180px;
+}
+
+aside > img{
+    height:100%;
+    position:absolute;
+    left:-50%;
+}
+
+input[type="number"]{
+    width:4ch;
+}
+
+main{
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+    gap:1rem;
+}
+
+main > .billeterie{
+    margin-left:-2rem;
+    margin-right:-2rem;
+    padding:1rem 2rem;
+    background:oklch(0.99 0 0);
+    border:1px dashed oklch(0.9 0 0 / 1);
+}
+
+main > .billeterie > p{
+    margin-bottom:0.5rem;
+}
+
+main > .billeterie > h2{
+    margin-bottom:0.5rem;
+}
+
+button{
+    line-height:1rem;
+    padding:0.25rem 0.5rem;
+
+    color:white;
+    border:none;
+    font-family:sans-serif;
+    font-weight:bold;
+    background:#1d3bb5;
+}
+
+@media (width < 600px){
+    body{
+        display:flex;
+        flex-direction:column;
+        height:max-content;
+        overflow:overlay;
+        align-items:center;
+    }
+
+    main, aside{
+        position:relative;
+
+        padding:1rem;
+        margin-top:2rem;
+        top:unset;
+        left:unset;
+        bottom:unset;
+        right:unset;
+        min-height:640px;
+        width:100%;
+        box-sizing:border-box;
+    }
+
+    aside{
+        display:none;
+        margin-bottom:1rem;
+    }
+}
